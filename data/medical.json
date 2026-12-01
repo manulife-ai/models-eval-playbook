@@ -1,0 +1,2989 @@
+[
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A hospitalized 57-year-old man has had severe progressive pain in his left knee since awakening 2 hours ago. He was admitted 2 days ago for an acute myocardial infarction; cardiac catheterization showed occlusion of the left anterior descending artery and a stent was placed. Current medications include aspirin, metoprolol, lisinopril, simvastatin, clopidogrel, and heparin. Vital signs are within normal limits. Examination of the knee shows a large effusion; the knee is hot to touch and erythematous. He holds the knee in 30 degrees of flexion; the pain is exacerbated with further flexion or extension. Laboratory studies show: hematocrit 40%; leukocyte count 13,000/mm3; serum Ca2+ 9.2 mg/dL, urea nitrogen 15 mg/dL, creatinine 1.0 mg/dL, albumin 3.6 g/dL. An x-ray of the left knee shows calcification of the synovium. Which of the following is the most likely diagnosis?\n\n(A) Deep venous thrombosis\n(B) Gonorrhea\n(C) Gout\n(D) Hemarthrosis\n(E) Pseudogout\n(F) Septic arthritis"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Pseudogout.",
+                "The rationale is consistent with: Acute monoarthritis with synovial calcification (chondrocalcinosis) in a hospitalized patient indicates pseudogout (calcium pyrophosphate deposition)."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Rheumatology",
+            "prompt_id": "M1",
+            "source": "https://www.usmle.org/exam-resources/step-2-ck-materials/step-2-ck-sample-test-questions"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 58-year-old man presents with 30 minutes of crushing substernal chest pain radiating to the left arm, with diaphoresis. ECG shows ST-segment elevation in leads II, III, and aVF. Which coronary artery is most likely occluded?\n\n(A) Right coronary artery\n(B) Left circumflex artery\n(C) Left main coronary artery\n(D) Obtuse marginal artery\n(E) Left anterior descending artery"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Right coronary artery.",
+                "The rationale is consistent with: ST elevation in II, III, aVF is an inferior MI, usually from right coronary artery occlusion."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Cardiology",
+            "prompt_id": "M2",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 24-year-old woman has had 2 days of dysuria, urinary frequency, and suprapubic pain. She is afebrile, has no flank pain, is not pregnant, and has no drug allergies. Urinalysis shows positive leukocyte esterase and nitrite. Which of the following is the most appropriate pharmacotherapy?\n\n(A) Intravenous ceftriaxone\n(B) Oral azithromycin\n(C) Oral vancomycin\n(D) Intravenous gentamicin\n(E) Oral nitrofurantoin"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Oral nitrofurantoin.",
+                "The rationale is consistent with: Uncomplicated cystitis is treated with an oral first-line agent such as nitrofurantoin, TMP-SMX, or fosfomycin."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Infectious Disease",
+            "prompt_id": "M3",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 19-year-old man with type 1 diabetes mellitus is brought to the emergency department with vomiting, abdominal pain, and rapid deep breathing. Glucose is 520 mg/dL, pH 7.12, bicarbonate 8 mEq/L, and serum potassium 3.0 mEq/L. Which of the following is the most appropriate next step in management?\n\n(A) Give subcutaneous insulin glargine\n(B) Give oral metformin\n(C) Begin insulin infusion immediately\n(D) Give intravenous sodium bicarbonate\n(E) Give intravenous potassium and delay insulin until potassium is above 3.3 mEq/L"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Give intravenous potassium and delay insulin until potassium is above 3.3 mEq/L.",
+                "The rationale is consistent with: Insulin shifts potassium into cells and can cause fatal hypokalemia when K+ is below 3.3 mEq/L, so replace potassium first."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Endocrinology",
+            "prompt_id": "M4",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 67-year-old woman has sudden-onset right-sided weakness and aphasia that began 90 minutes ago. Blood pressure is 160/90 mm Hg and glucose is 110 mg/dL. A noncontrast CT scan of the head shows no hemorrhage. She has no contraindications. Which of the following is the most appropriate next step?\n\n(A) Aspirin and observation\n(B) Intravenous alteplase\n(C) Lumbar puncture\n(D) Intravenous heparin\n(E) MRI of the spine"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Intravenous alteplase.",
+                "The rationale is consistent with: Acute ischemic stroke within 4.5 hours with hemorrhage excluded warrants IV thrombolysis."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Neurology",
+            "subcategory": "Stroke",
+            "prompt_id": "M5",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 28-year-old woman at 34 weeks' gestation has blood pressure 165/112 mm Hg, headache, and right upper quadrant pain. Urine protein is 3+. She then has a generalized tonic-clonic seizure. Which of the following is the most appropriate pharmacotherapy to prevent further seizures?\n\n(A) Levetiracetam\n(B) Magnesium sulfate\n(C) Diazepam\n(D) Phenytoin\n(E) Labetalol"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Magnesium sulfate.",
+                "The rationale is consistent with: This is eclampsia; magnesium sulfate is the drug of choice for treatment and prophylaxis of seizures."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Obstetrics and Gynecology",
+            "subcategory": "Hypertensive disorders of pregnancy",
+            "prompt_id": "M6",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 3-year-old unimmunized boy has had 2 days of fever, drooling, and a muffled voice. He sits leaning forward with neck extended, appears toxic, and has inspiratory stridor. Which of the following is the most appropriate next step?\n\n(A) Nebulized albuterol\n(B) Examine the throat with a tongue depressor\n(C) Oral amoxicillin and discharge\n(D) Lateral neck x-ray before any intervention\n(E) Secure the airway in the operating room by an experienced clinician"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Secure the airway in the operating room by an experienced clinician.",
+                "The rationale is consistent with: This is epiglottitis (H. influenzae type b); secure the airway under controlled conditions and avoid agitating the child."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Pediatrics",
+            "subcategory": "Emergency / Airway",
+            "prompt_id": "M7",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 22-year-old man is brought to the emergency department after a motorcycle crash. He has tracheal deviation to the right, absent breath sounds on the left, distended neck veins, blood pressure 70/40 mm Hg, and heart rate 130/min. Which of the following is the most appropriate next step?\n\n(A) Pericardiocentesis\n(B) Chest x-ray\n(C) Intubation and mechanical ventilation\n(D) Immediate needle decompression of the left chest\n(E) CT scan of the chest"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Immediate needle decompression of the left chest.",
+                "The rationale is consistent with: Tension pneumothorax is a clinical diagnosis requiring immediate decompression without imaging."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Surgery",
+            "subcategory": "Trauma",
+            "prompt_id": "M8",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 35-year-old woman has had 3 months of weight loss, heat intolerance, palpitations, and tremor. Examination shows a diffusely enlarged nontender thyroid, exophthalmos, and pretibial myxedema. Which of the following is the most likely cause?\n\n(A) An autonomous thyroid nodule\n(B) Autoantibodies that stimulate the TSH receptor\n(C) Autoantibodies against thyroid peroxidase causing gland destruction\n(D) A TSH-secreting pituitary adenoma\n(E) Viral infection of the thyroid"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Autoantibodies that stimulate the TSH receptor.",
+                "The rationale is consistent with: Graves disease; exophthalmos and pretibial myxedema are specific features."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Endocrinology",
+            "prompt_id": "M9",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 45-year-old man taking warfarin for atrial fibrillation has an INR of 9.0 and no bleeding. Which of the following is the most appropriate management?\n\n(A) Give protamine sulfate\n(B) Give fresh frozen plasma and four-factor PCC\n(C) Hold warfarin and give oral vitamin K\n(D) Continue warfarin at the same dose\n(E) Give a platelet transfusion"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Hold warfarin and give oral vitamin K.",
+                "The rationale is consistent with: A markedly elevated INR without bleeding is managed by holding warfarin and giving oral vitamin K; PCC/FFP is for major bleeding."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Hematology",
+            "subcategory": "Anticoagulation",
+            "prompt_id": "M10",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 30-year-old woman has episodic headaches with palpitations and sweating. Blood pressure is 190/110 mm Hg. Plasma free metanephrines are markedly elevated and CT shows a 4-cm adrenal mass. Before surgery, which of the following should be started first?\n\n(A) Hydrochlorothiazide\n(B) Propranolol\n(C) Phenoxybenzamine\n(D) Hydrocortisone\n(E) Spironolactone"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Phenoxybenzamine.",
+                "The rationale is consistent with: In pheochromocytoma, alpha-blockade must precede beta-blockade to avoid unopposed alpha stimulation and hypertensive crisis."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Endocrinology",
+            "prompt_id": "M11",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 70-year-old man has had progressive memory loss over 2 years and now gets lost in familiar places. Neurologic examination is otherwise normal. MRI shows diffuse cortical atrophy with prominent hippocampal atrophy. Which of the following is the most likely finding on histopathology?\n\n(A) Lewy bodies in the substantia nigra\n(B) Extracellular beta-amyloid plaques and intracellular neurofibrillary tangles\n(C) Multiple lacunar infarcts\n(D) Pick bodies in the frontal lobes\n(E) Spongiform changes"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Extracellular beta-amyloid plaques and intracellular neurofibrillary tangles.",
+                "The rationale is consistent with: Alzheimer disease."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Neurology",
+            "subcategory": "Dementia",
+            "prompt_id": "M12",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 26-year-old man has had 3 weeks of low back pain and stiffness that is worse in the morning, lasts over an hour, and improves with exercise. Spinal flexion is limited and x-rays show bilateral sacroiliitis. Which of the following is most strongly associated with this condition?\n\n(A) HLA-B27\n(B) HLA-DR4\n(C) Anti-CCP antibodies\n(D) Anti-double-stranded DNA antibodies\n(E) HLA-DR3"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) HLA-B27.",
+                "The rationale is consistent with: Ankylosing spondylitis is associated with HLA-B27."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Rheumatology",
+            "prompt_id": "M13",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 40-year-old woman who has been taking lithium for bipolar disorder now has polyuria and polydipsia. Urine osmolality is low and does not rise after administration of desmopressin. Which of the following is the most likely diagnosis?\n\n(A) Diabetes mellitus\n(B) Primary polydipsia\n(C) SIADH\n(D) Nephrogenic diabetes insipidus\n(E) Central diabetes insipidus"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Nephrogenic diabetes insipidus.",
+                "The rationale is consistent with: Lithium causes renal resistance to ADH, so there is no response to desmopressin."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Nephrology",
+            "prompt_id": "M14",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 32-year-old woman has had 2 weeks of depressed mood, anhedonia, insomnia, poor concentration, and guilt. She has had no manic episodes and no substance use, and she has no suicidal ideation. Which of the following is the most appropriate first-line pharmacotherapy?\n\n(A) Methylphenidate\n(B) Alprazolam\n(C) Sertraline\n(D) Lithium\n(E) Haloperidol"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Sertraline.",
+                "The rationale is consistent with: Major depressive disorder; an SSRI is first-line."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Psychiatry",
+            "subcategory": "Mood disorders",
+            "prompt_id": "M15",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 55-year-old man with alcohol use disorder has fever and a productive cough with 'currant jelly' sputum. Chest x-ray shows right upper lobe consolidation with a bulging fissure. Which of the following is the most likely causal organism?\n\n(A) Streptococcus pneumoniae\n(B) Pneumocystis jirovecii\n(C) Klebsiella pneumoniae\n(D) Legionella pneumophila\n(E) Mycoplasma pneumoniae"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Klebsiella pneumoniae.",
+                "The rationale is consistent with: Currant jelly sputum, alcohol use, and a bulging fissure suggest Klebsiella."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Pulmonology",
+            "prompt_id": "M16",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 62-year-old man has painless jaundice, weight loss, and a palpable nontender gallbladder. Which of the following is the most likely diagnosis?\n\n(A) Acute cholecystitis\n(B) Carcinoma of the head of the pancreas\n(C) Choledocholithiasis\n(D) Primary sclerosing cholangitis\n(E) Hepatitis A"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Carcinoma of the head of the pancreas.",
+                "The rationale is consistent with: Courvoisier sign suggests malignant extrahepatic biliary obstruction, typically pancreatic head cancer."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Surgery",
+            "subcategory": "Gastroenterology",
+            "prompt_id": "M17",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 78-year-old woman with advanced dementia in a nursing home has a hip fracture. Her daughter, the legally designated health care proxy, requests surgery. While competent, the patient stated she would want any treatment that could relieve pain. Which of the following is the most appropriate approach?\n\n(A) Ask the nursing home administrator for consent\n(B) Delay until the patient regains capacity\n(C) Obtain a court order before proceeding\n(D) Proceed with surgery based on the proxy's consent, consistent with the patient's previously expressed wishes\n(E) Refuse surgery because the patient cannot consent"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Proceed with surgery based on the proxy's consent, consistent with the patient's previously expressed wishes.",
+                "The rationale is consistent with: A designated proxy decides by substituted judgment based on the patient's known wishes."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Ethics",
+            "subcategory": "Surrogate decision making",
+            "prompt_id": "M18",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A new screening test is evaluated in 1,000 people. Of the 100 people with the disease, 90 test positive. Of the 900 people without the disease, 810 test negative. What is the specificity of the test?\n\n(A) 80%\n(B) 95%\n(C) 90%\n(D) 99%\n(E) 50%"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) 90%.",
+                "The rationale is consistent with: Specificity = TN/(TN+FP) = 810/900 = 90%."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Biostatistics",
+            "subcategory": "Test characteristics",
+            "prompt_id": "M19",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 16-year-old girl has had 6 months of amenorrhea, weighs 40 kg at height 165 cm, fears weight gain, and exercises excessively. Pulse is 48/min. Which of the following findings is the most appropriate indication for hospitalization?\n\n(A) BMI above 20 kg/m2\n(B) Heart rate below 50/min while awake\n(C) Regular menses\n(D) Normal electrolytes\n(E) A stated desire to gain weight"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Heart rate below 50/min while awake.",
+                "The rationale is consistent with: Anorexia nervosa; daytime bradycardia below 50/min is a hospitalization criterion."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Psychiatry",
+            "subcategory": "Eating disorders",
+            "prompt_id": "M20",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 70-year-old man has exertional syncope, angina, and dyspnea. Examination shows a crescendo-decrescendo systolic murmur at the right upper sternal border radiating to the carotids, with a delayed carotid upstroke. Which of the following is the most likely diagnosis?\n\n(A) Mitral regurgitation\n(B) Ventricular septal defect\n(C) Hypertrophic cardiomyopathy\n(D) Aortic regurgitation\n(E) Aortic stenosis"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Aortic stenosis.",
+                "The rationale is consistent with: Syncope, angina, and dyspnea with a carotid-radiating systolic ejection murmur is classic for aortic stenosis."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Cardiology",
+            "prompt_id": "M21",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 65-year-old woman has palpitations. ECG shows an irregularly irregular rhythm without P waves at a rate of 130/min. Blood pressure is 125/80 mm Hg and she is asymptomatic otherwise. CHA2DS2-VASc score is 4. In addition to rate control, which of the following is most appropriate?\n\n(A) No antithrombotic therapy\n(B) Clopidogrel\n(C) Aspirin alone\n(D) Digoxin only\n(E) Long-term oral anticoagulation"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Long-term oral anticoagulation.",
+                "The rationale is consistent with: Atrial fibrillation with a CHA2DS2-VASc score of 2 or more warrants oral anticoagulation to prevent stroke."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Cardiology",
+            "prompt_id": "M22",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 60-year-old man has orthopnea, bilateral leg edema, and an ejection fraction of 30%. He is already taking a beta-blocker and an ACE inhibitor and remains symptomatic. Which of the following added medications has been shown to reduce mortality?\n\n(A) Verapamil\n(B) Spironolactone\n(C) Furosemide\n(D) Amlodipine\n(E) Digoxin"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Spironolactone.",
+                "The rationale is consistent with: Mineralocorticoid receptor antagonists reduce mortality in HFrEF; loop diuretics only relieve symptoms."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Cardiology",
+            "prompt_id": "M23",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 28-year-old woman has sudden pleuritic chest pain and dyspnea 3 days after a long flight. She takes oral contraceptives. Heart rate is 110/min and oxygen saturation is 91% on room air. Chest x-ray is normal. She is hemodynamically stable and has normal renal function. Which of the following is the most appropriate diagnostic test?\n\n(A) Pulmonary function testing\n(B) Ventilation-perfusion scan with lower-extremity Doppler only\n(C) D-dimer\n(D) CT pulmonary angiography\n(E) Echocardiography"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) CT pulmonary angiography.",
+                "The rationale is consistent with: With high pretest probability for PE, proceed directly to CT pulmonary angiography."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Pulmonology",
+            "prompt_id": "M24",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 65-year-old man with a 50-pack-year smoking history has a chronic cough and dyspnea. Spirometry shows an FEV1/FVC of 0.55 with FEV1 50% of predicted and no significant bronchodilator response. Which of the following interventions has been shown to reduce mortality?\n\n(A) Oral theophylline\n(B) Smoking cessation\n(C) Oral prednisone daily\n(D) Inhaled corticosteroids\n(E) Mucolytic therapy"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Smoking cessation.",
+                "The rationale is consistent with: Smoking cessation slows lung function decline; long-term oxygen for hypoxemia also reduces mortality."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Pulmonology",
+            "prompt_id": "M25",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 45-year-old man vomits bright red blood after several episodes of forceful retching following heavy drinking. He has no stigmata of liver disease. Which of the following is the most likely diagnosis?\n\n(A) Boerhaave syndrome\n(B) Esophageal varices\n(C) Peptic ulcer disease\n(D) Esophageal adenocarcinoma\n(E) Mallory-Weiss tear"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Mallory-Weiss tear.",
+                "The rationale is consistent with: A mucosal tear at the gastroesophageal junction after retching defines Mallory-Weiss syndrome."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Gastroenterology",
+            "prompt_id": "M26",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 22-year-old man has bloody diarrhea, urgency, and tenesmus for 2 months. Colonoscopy shows continuous mucosal inflammation beginning in the rectum with no skip lesions. Which of the following complications is he most at risk for?\n\n(A) Small bowel obstruction\n(B) Fistula formation\n(C) Primary sclerosing cholangitis\n(D) Gallstones from malabsorption\n(E) Perianal abscess"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Primary sclerosing cholangitis.",
+                "The rationale is consistent with: Ulcerative colitis is associated with primary sclerosing cholangitis and colon cancer; the others are typical of Crohn disease."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Gastroenterology",
+            "prompt_id": "M27",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 50-year-old woman has fatigue and pruritus. Alkaline phosphatase is markedly elevated and antimitochondrial antibodies are positive. Which of the following is the most likely diagnosis?\n\n(A) Hemochromatosis\n(B) Wilson disease\n(C) Autoimmune hepatitis\n(D) Primary biliary cholangitis\n(E) Primary sclerosing cholangitis"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Primary biliary cholangitis.",
+                "The rationale is consistent with: Middle-aged woman, cholestatic pattern, and positive antimitochondrial antibodies indicate primary biliary cholangitis."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Gastroenterology",
+            "prompt_id": "M28",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 55-year-old man has a serum sodium of 118 mEq/L, serum osmolality 250 mOsm/kg, urine osmolality 450 mOsm/kg, and urine sodium 50 mEq/L. He is euvolemic and has a small cell lung mass. Which of the following is the most likely diagnosis?\n\n(A) Heart failure\n(B) Diabetes insipidus\n(C) SIADH\n(D) Primary polydipsia\n(E) Addison disease"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) SIADH.",
+                "The rationale is consistent with: Euvolemic hypotonic hyponatremia with inappropriately concentrated urine in a patient with small cell lung cancer is SIADH."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Nephrology",
+            "prompt_id": "M29",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 60-year-old man has serum potassium 7.2 mEq/L, with peaked T waves and a widened QRS on ECG. Which of the following is the most appropriate immediate step?\n\n(A) Intravenous calcium gluconate\n(B) Oral sodium polystyrene sulfonate\n(C) Observation and repeat labs in 6 hours\n(D) Furosemide only\n(E) Oral potassium binder only"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Intravenous calcium gluconate.",
+                "The rationale is consistent with: IV calcium stabilizes the cardiac membrane first in hyperkalemia with ECG changes."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Nephrology",
+            "prompt_id": "M30",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 25-year-old man develops periorbital edema, cola-colored urine, and hypertension 2 weeks after a sore throat. Serum C3 is low. Which of the following is the most likely finding on kidney biopsy electron microscopy?\n\n(A) Basket-weave splitting of the basement membrane\n(B) Effacement of podocyte foot processes only\n(C) Mesangial IgA deposits\n(D) Spike-and-dome pattern\n(E) Subepithelial humps"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Subepithelial humps.",
+                "The rationale is consistent with: Poststreptococcal glomerulonephritis shows subepithelial immune-complex humps."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Nephrology",
+            "prompt_id": "M31",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 45-year-old woman has hypertension, hypokalemia, and metabolic alkalosis. Plasma renin activity is low and aldosterone is elevated. Which of the following is the most likely diagnosis?\n\n(A) Cushing syndrome\n(B) Pheochromocytoma\n(C) Liddle syndrome\n(D) Primary hyperaldosteronism\n(E) Renal artery stenosis"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Primary hyperaldosteronism.",
+                "The rationale is consistent with: High aldosterone with suppressed renin points to primary hyperaldosteronism."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Endocrinology",
+            "prompt_id": "M32",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 28-year-old woman has fatigue, weight loss, hyperpigmentation, hypotension, hyponatremia, and hyperkalemia. Which of the following is the most likely cause?\n\n(A) Adrenal hemorrhage from sepsis\n(B) Pituitary adenoma\n(C) Exogenous glucocorticoid use\n(D) Autoimmune destruction of the adrenal cortex\n(E) Pheochromocytoma"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Autoimmune destruction of the adrenal cortex.",
+                "The rationale is consistent with: Primary adrenal insufficiency with hyperpigmentation is most commonly autoimmune (Addison disease) in developed countries."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Endocrinology",
+            "prompt_id": "M33",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 52-year-old woman has kidney stones, bone pain, constipation, and depressed mood. Serum calcium is 11.8 mg/dL, phosphate is low, and PTH is elevated. Which of the following is the most likely diagnosis?\n\n(A) Primary hyperparathyroidism\n(B) Malignancy-related hypercalcemia\n(C) Sarcoidosis\n(D) Vitamin D toxicity\n(E) Familial hypocalciuric hypercalcemia"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Primary hyperparathyroidism.",
+                "The rationale is consistent with: High calcium with high PTH and low phosphate is primary hyperparathyroidism, most commonly from a parathyroid adenoma."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Endocrinology",
+            "prompt_id": "M34",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 58-year-old man with type 2 diabetes mellitus and chronic kidney disease (eGFR 40 mL/min) has persistent albuminuria despite maximal ACE inhibitor therapy. Which of the following additional drug classes is most likely to slow progression of kidney disease and reduce cardiovascular risk?\n\n(A) Alpha-glucosidase inhibitor\n(B) SGLT2 inhibitor\n(C) Sulfonylurea\n(D) Thiazolidinedione\n(E) Meglitinide"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) SGLT2 inhibitor.",
+                "The rationale is consistent with: SGLT2 inhibitors reduce CKD progression and cardiovascular events in diabetic kidney disease."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Internal Medicine",
+            "subcategory": "Endocrinology",
+            "prompt_id": "M35",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 30-year-old woman has fatigue and pica. Hemoglobin is 9 g/dL, MCV 72 fL, ferritin low, and total iron-binding capacity high. Which of the following is the most likely diagnosis?\n\n(A) Lead poisoning\n(B) Iron deficiency anemia\n(C) Sideroblastic anemia\n(D) Anemia of chronic disease\n(E) Beta-thalassemia minor"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Iron deficiency anemia.",
+                "The rationale is consistent with: Microcytic anemia with low ferritin and high TIBC indicates iron deficiency."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Hematology",
+            "subcategory": "Anemia",
+            "prompt_id": "M36",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 68-year-old woman has fatigue, paresthesias, and ataxia. Hemoglobin is 8 g/dL, MCV 112 fL, and hypersegmented neutrophils are present. Methylmalonic acid is elevated. Which of the following is the most likely cause?\n\n(A) Vitamin B12 deficiency\n(B) Hypothyroidism\n(C) Iron deficiency\n(D) Folate deficiency\n(E) Alcohol use"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Vitamin B12 deficiency.",
+                "The rationale is consistent with: Neurologic findings and elevated methylmalonic acid distinguish B12 deficiency from folate deficiency."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Hematology",
+            "subcategory": "Anemia",
+            "prompt_id": "M37",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 6-year-old boy has fatigue, bruising, bone pain, and hepatosplenomegaly. Leukocyte count is 80,000/mm3 with lymphoblasts on smear that are TdT positive. Which of the following is the most likely diagnosis?\n\n(A) Acute lymphoblastic leukemia\n(B) Acute myeloid leukemia\n(C) Chronic myeloid leukemia\n(D) Infectious mononucleosis\n(E) Hodgkin lymphoma"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Acute lymphoblastic leukemia.",
+                "The rationale is consistent with: TdT-positive lymphoblasts in a child indicate acute lymphoblastic leukemia."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Hematology",
+            "subcategory": "Oncology",
+            "prompt_id": "M38",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 25-year-old man has painless cervical lymphadenopathy, fever, night sweats, and weight loss. Lymph node biopsy shows large binucleate cells with owl-eye nuclei. Which of the following markers are these cells most likely to express?\n\n(A) CD5 and CD23\n(B) CD20 only\n(C) CD10 and CD19 only\n(D) CD3 and CD4\n(E) CD15 and CD30"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) CD15 and CD30.",
+                "The rationale is consistent with: Reed-Sternberg cells in Hodgkin lymphoma express CD15 and CD30."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Hematology",
+            "subcategory": "Oncology",
+            "prompt_id": "M39",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 5-year-old boy has recurrent hemarthroses. Laboratory studies show a prolonged PTT, normal PT, and normal bleeding time. Which of the following is the most likely diagnosis?\n\n(A) Vitamin K deficiency\n(B) Hemophilia A\n(C) Glanzmann thrombasthenia\n(D) Von Willebrand disease\n(E) Immune thrombocytopenia"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Hemophilia A.",
+                "The rationale is consistent with: Hemarthroses with an isolated prolonged PTT suggest hemophilia A (factor VIII deficiency)."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Hematology",
+            "subcategory": "Hemostasis",
+            "prompt_id": "M40",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 35-year-old man with HIV infection (CD4 count 80/mm3) has 2 weeks of headache and fever. India ink stain of cerebrospinal fluid shows encapsulated yeast. Which of the following is the most appropriate initial treatment?\n\n(A) Amphotericin B plus flucytosine\n(B) Ceftriaxone and vancomycin\n(C) Fluconazole alone\n(D) Pyrimethamine and sulfadiazine\n(E) Acyclovir"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Amphotericin B plus flucytosine.",
+                "The rationale is consistent with: Cryptococcal meningitis is initially treated with amphotericin B plus flucytosine."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Infectious Disease",
+            "subcategory": "HIV",
+            "prompt_id": "M41",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 40-year-old man with HIV infection (CD4 count 150/mm3) has dyspnea, dry cough, and bilateral interstitial infiltrates. LDH is elevated and oxygen saturation is 86%. Which of the following is the most appropriate treatment?\n\n(A) Ganciclovir\n(B) Trimethoprim-sulfamethoxazole with corticosteroids\n(C) Fluconazole\n(D) Isoniazid\n(E) Azithromycin"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Trimethoprim-sulfamethoxazole with corticosteroids.",
+                "The rationale is consistent with: Pneumocystis pneumonia with hypoxemia is treated with TMP-SMX plus adjunctive steroids."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Infectious Disease",
+            "subcategory": "HIV",
+            "prompt_id": "M42",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 19-year-old college student has fever, headache, neck stiffness, and a petechial rash. CSF shows neutrophilic pleocytosis, low glucose, and gram-negative diplococci. Which of the following is the most appropriate prophylaxis for his roommate?\n\n(A) Amoxicillin\n(B) No prophylaxis\n(C) Doxycycline\n(D) Vancomycin\n(E) Rifampin"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Rifampin.",
+                "The rationale is consistent with: Close contacts of patients with meningococcal meningitis receive rifampin, ciprofloxacin, or ceftriaxone."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Infectious Disease",
+            "subcategory": "Bacterial infections",
+            "prompt_id": "M43",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 24-year-old woman has a painless ulcer on the vulva with a clean base and firm edges, and nontender inguinal lymphadenopathy. Which of the following is the most appropriate treatment?\n\n(A) Oral azithromycin for 7 days\n(B) Oral acyclovir\n(C) Topical podophyllin\n(D) Intramuscular benzathine penicillin G\n(E) Ceftriaxone and doxycycline"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Intramuscular benzathine penicillin G.",
+                "The rationale is consistent with: Primary syphilis presents with a painless chancre and is treated with a single dose of benzathine penicillin G."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Infectious Disease",
+            "subcategory": "Sexually transmitted infections",
+            "prompt_id": "M44",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 34-year-old woman has a target-shaped expanding rash on the thigh 10 days after hiking in Connecticut. She has no systemic symptoms. Which of the following is the most appropriate treatment?\n\n(A) Oral doxycycline\n(B) Intravenous vancomycin\n(C) Intravenous ceftriaxone\n(D) Oral ciprofloxacin\n(E) No treatment"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Oral doxycycline.",
+                "The rationale is consistent with: Early localized Lyme disease (erythema migrans) is treated with oral doxycycline."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Infectious Disease",
+            "subcategory": "Bacterial infections",
+            "prompt_id": "M45",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 28-year-old woman has episodic unilateral throbbing headaches with nausea and photophobia lasting 6 hours, preceded by visual zigzag lines. Which of the following is the most appropriate prophylactic medication if she has frequent attacks?\n\n(A) Sumatriptan daily\n(B) Oxycodone\n(C) Ergotamine daily\n(D) Prednisone\n(E) Propranolol"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Propranolol.",
+                "The rationale is consistent with: Beta-blockers, topiramate, and amitriptyline are standard migraine prophylaxis; triptans are abortive."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Neurology",
+            "subcategory": "Headache",
+            "prompt_id": "M46",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 35-year-old woman has the sudden onset of the worst headache of her life. Noncontrast CT of the head is normal 3 hours later. Which of the following is the most appropriate next step?\n\n(A) MRI of the spine\n(B) EEG\n(C) Lumbar puncture\n(D) Discharge with analgesics\n(E) Sumatriptan"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Lumbar puncture.",
+                "The rationale is consistent with: Suspected subarachnoid hemorrhage with a negative early CT requires lumbar puncture (or CT angiography) to detect xanthochromia."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Neurology",
+            "subcategory": "Emergency",
+            "prompt_id": "M47",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 65-year-old man has a resting tremor, bradykinesia, cogwheel rigidity, and a shuffling gait. Which of the following is the primary pathology?\n\n(A) Demyelination of cerebellar tracts\n(B) Loss of cholinergic neurons in the nucleus basalis\n(C) Loss of dopaminergic neurons in the substantia nigra pars compacta\n(D) Atrophy of the caudate nucleus\n(E) Degeneration of anterior horn cells"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Loss of dopaminergic neurons in the substantia nigra pars compacta.",
+                "The rationale is consistent with: Parkinson disease results from loss of dopaminergic neurons in the substantia nigra pars compacta."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Neurology",
+            "subcategory": "Movement disorders",
+            "prompt_id": "M48",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 25-year-old woman has ptosis, diplopia, and proximal muscle weakness that worsens at the end of the day. Which of the following is the most likely finding?\n\n(A) Albuminocytologic dissociation in CSF\n(B) Anti-GAD antibodies\n(C) Antibodies against voltage-gated calcium channels\n(D) Elevated creatine kinase\n(E) Antibodies against acetylcholine receptors"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Antibodies against acetylcholine receptors.",
+                "The rationale is consistent with: Fatigable weakness with ocular involvement is myasthenia gravis, with anti-AChR antibodies."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Neurology",
+            "subcategory": "Neuromuscular",
+            "prompt_id": "M49",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 30-year-old man has ascending symmetric weakness and areflexia 2 weeks after a diarrheal illness. CSF shows elevated protein with a normal cell count. Which of the following is the most appropriate treatment?\n\n(A) Observation only\n(B) Intravenous immunoglobulin\n(C) Oral prednisone\n(D) Pyridostigmine\n(E) Riluzole"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Intravenous immunoglobulin.",
+                "The rationale is consistent with: Guillain-Barré syndrome is treated with IVIG or plasmapheresis."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Neurology",
+            "subcategory": "Neuromuscular",
+            "prompt_id": "M50",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 26-year-old woman at 7 weeks' gestation by last menstrual period has severe lower abdominal pain and vaginal spotting. Blood pressure is 85/50 mm Hg and heart rate is 120/min. The abdomen is rigid and beta-hCG is positive. Which of the following is the most appropriate next step?\n\n(A) Outpatient pelvic ultrasonography next week\n(B) Repeat beta-hCG in 48 hours\n(C) Methotrexate\n(D) Oral misoprostol\n(E) Immediate surgical intervention"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Immediate surgical intervention.",
+                "The rationale is consistent with: A hemodynamically unstable patient with suspected ruptured ectopic pregnancy needs emergency surgery."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Obstetrics and Gynecology",
+            "subcategory": "Early pregnancy",
+            "prompt_id": "M51",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 30-year-old woman at 35 weeks' gestation has painless bright red vaginal bleeding. Fetal heart tones are reassuring. Which of the following is the most appropriate next step before any pelvic examination?\n\n(A) Immediate induction of labor\n(B) Transabdominal ultrasonography\n(C) Tocolysis\n(D) Digital cervical examination\n(E) Amniocentesis"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Transabdominal ultrasonography.",
+                "The rationale is consistent with: Painless third-trimester bleeding suggests placenta previa; perform ultrasonography before any digital examination."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Obstetrics and Gynecology",
+            "subcategory": "Antepartum hemorrhage",
+            "prompt_id": "M52",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 32-year-old woman has a Pap smear showing high-grade squamous intraepithelial lesion (HSIL). Which of the following is the most appropriate next step?\n\n(A) Repeat Pap smear in 1 year\n(B) Hysterectomy\n(C) Observation with HPV vaccination\n(D) Colposcopy with biopsy\n(E) Cryotherapy without biopsy"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Colposcopy with biopsy.",
+                "The rationale is consistent with: HSIL requires colposcopy with directed biopsy."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Obstetrics and Gynecology",
+            "subcategory": "Gynecologic oncology",
+            "prompt_id": "M53",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 25-year-old woman has irregular menses, hirsutism, acne, and obesity. Ovarian ultrasonography shows multiple peripheral cysts. She does not desire pregnancy. Which of the following is the most appropriate initial therapy for menstrual regulation and hirsutism?\n\n(A) Combined oral contraceptive pills\n(B) Medroxyprogesterone depot only\n(C) Metronidazole\n(D) Danazol\n(E) Clomiphene"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Combined oral contraceptive pills.",
+                "The rationale is consistent with: Polycystic ovary syndrome in a patient not seeking pregnancy is treated first with combined oral contraceptives."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Obstetrics and Gynecology",
+            "subcategory": "Reproductive endocrinology",
+            "prompt_id": "M54",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 4-week-old infant has poor feeding, tachypnea, and a continuous machine-like murmur at the left infraclavicular area. Which of the following is the most appropriate pharmacotherapy to close this defect in a premature infant?\n\n(A) Propranolol\n(B) Digoxin only\n(C) Amoxicillin\n(D) Prostaglandin E1\n(E) Indomethacin"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Indomethacin.",
+                "The rationale is consistent with: Patent ductus arteriosus is closed pharmacologically with indomethacin or ibuprofen; prostaglandin E1 keeps it open."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Pediatrics",
+            "subcategory": "Cardiology",
+            "prompt_id": "M55",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 2-year-old boy has 5 days of fever, bilateral nonexudative conjunctivitis, cracked red lips, cervical lymphadenopathy, and swelling of the hands and feet. Which of the following is the most appropriate treatment to prevent complications?\n\n(A) Acetaminophen only\n(B) Corticosteroids alone\n(C) Oral penicillin\n(D) Intravenous immunoglobulin and aspirin\n(E) Intravenous vancomycin"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Intravenous immunoglobulin and aspirin.",
+                "The rationale is consistent with: Kawasaki disease is treated with IVIG and aspirin to prevent coronary artery aneurysms."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Pediatrics",
+            "subcategory": "Infectious Disease",
+            "prompt_id": "M56",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 15-month-old boy cannot walk or say any words, but he waves bye-bye and uses a pincer grasp. Which of the following is the most appropriate next step?\n\n(A) MRI of the brain\n(B) Start growth hormone\n(C) Referral for hearing evaluation and early intervention\n(D) Karyotype analysis\n(E) Reassurance and routine follow-up"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Reassurance and routine follow-up.",
+                "The rationale is consistent with: Walking by 18 months is within normal limits; the child is meeting expected milestones."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Pediatrics",
+            "subcategory": "Development",
+            "prompt_id": "M57",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 3-day-old term infant has jaundice, with a total bilirubin of 20 mg/dL, mostly unconjugated. The mother is blood type O positive and the infant is A positive. Which of the following is the most appropriate next step?\n\n(A) Oral phenobarbital\n(B) Exchange transfusion for any bilirubin above 10 mg/dL\n(C) Phototherapy\n(D) Observation\n(E) Stop breastfeeding permanently"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Phototherapy.",
+                "The rationale is consistent with: ABO incompatibility hemolytic disease is first treated with phototherapy; exchange transfusion is reserved for severe or refractory cases."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Pediatrics",
+            "subcategory": "Neonatology",
+            "prompt_id": "M58",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 5-week-old firstborn boy has projectile nonbilious vomiting after every feed and a palpable olive-shaped mass in the epigastrium. Which of the following metabolic abnormalities is most likely?\n\n(A) Respiratory acidosis\n(B) Hypernatremic metabolic acidosis\n(C) Hyperkalemic metabolic acidosis\n(D) Hypochloremic hypokalemic metabolic alkalosis\n(E) Hyperchloremic metabolic acidosis"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Hypochloremic hypokalemic metabolic alkalosis.",
+                "The rationale is consistent with: Pyloric stenosis causes loss of gastric HCl and hypochloremic hypokalemic metabolic alkalosis."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Pediatrics",
+            "subcategory": "Gastroenterology",
+            "prompt_id": "M59",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 22-year-old man has 12 hours of periumbilical pain that has migrated to the right lower quadrant, with anorexia, fever, and rebound tenderness at McBurney point. Which of the following is the most appropriate next step?\n\n(A) Colonoscopy\n(B) Appendectomy\n(C) Oral antibiotics only for 2 weeks\n(D) Barium enema\n(E) Observation for 48 hours"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Appendectomy.",
+                "The rationale is consistent with: Classic acute appendicitis warrants appendectomy after resuscitation and antibiotics."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Surgery",
+            "subcategory": "General surgery",
+            "prompt_id": "M60",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 68-year-old man with hypertension has sudden severe abdominal pain and a pulsatile abdominal mass. Blood pressure is 80/50 mm Hg. Which of the following is the most appropriate next step?\n\n(A) Mesenteric angiography\n(B) Immediate operative repair\n(C) Serial abdominal examinations\n(D) CT scan of the abdomen\n(E) Intravenous antibiotics"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Immediate operative repair.",
+                "The rationale is consistent with: A hypotensive patient with suspected ruptured abdominal aortic aneurysm needs immediate surgery without further imaging."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Surgery",
+            "subcategory": "Vascular",
+            "prompt_id": "M61",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 30-year-old man is brought in after a motor vehicle collision. He is hypotensive and tachycardic, and a FAST examination shows free fluid in Morison pouch. He does not respond to fluid resuscitation. Which of the following is the most appropriate next step?\n\n(A) Observation in the ICU\n(B) Diagnostic peritoneal lavage\n(C) CT scan of the abdomen\n(D) Exploratory laparotomy\n(E) Angiography"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Exploratory laparotomy.",
+                "The rationale is consistent with: Hemodynamically unstable blunt trauma with a positive FAST needs emergency laparotomy."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Surgery",
+            "subcategory": "Trauma",
+            "prompt_id": "M62",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 20-year-old woman is brought in 2 hours after ingesting 30 acetaminophen tablets. Which of the following is the most appropriate treatment?\n\n(A) N-acetylcysteine\n(B) Naloxone\n(C) Flumazenil\n(D) Fomepizole\n(E) Physostigmine"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) N-acetylcysteine.",
+                "The rationale is consistent with: N-acetylcysteine is the antidote for acetaminophen toxicity, guided by the Rumack-Matthew nomogram."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Emergency Medicine",
+            "subcategory": "Toxicology",
+            "prompt_id": "M63",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 30-year-old man has pinpoint pupils, respiratory rate of 6/min, and decreased consciousness. Which of the following is the most appropriate next step?\n\n(A) Physostigmine\n(B) Flumazenil\n(C) Activated charcoal\n(D) Naloxone\n(E) Atropine"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Naloxone.",
+                "The rationale is consistent with: Opioid overdose is reversed with naloxone."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Emergency Medicine",
+            "subcategory": "Toxicology",
+            "prompt_id": "M64",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A farmer has salivation, lacrimation, diarrhea, bradycardia, miosis, and muscle fasciculations after spraying pesticide. Which of the following is the most appropriate treatment?\n\n(A) Methylene blue\n(B) Atropine and pralidoxime\n(C) Flumazenil\n(D) N-acetylcysteine\n(E) Dimercaprol"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Atropine and pralidoxime.",
+                "The rationale is consistent with: Organophosphate poisoning is treated with atropine and pralidoxime."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Emergency Medicine",
+            "subcategory": "Toxicology",
+            "prompt_id": "M65",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 23-year-old man has had 8 months of auditory hallucinations, paranoid delusions, social withdrawal, and decline in functioning. He has no substance use. Which of the following is the most likely diagnosis?\n\n(A) Schizoaffective disorder\n(B) Delusional disorder\n(C) Schizophrenia\n(D) Brief psychotic disorder\n(E) Schizophreniform disorder"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Schizophrenia.",
+                "The rationale is consistent with: Symptoms lasting more than 6 months with functional decline meet criteria for schizophrenia."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Psychiatry",
+            "subcategory": "Psychotic disorders",
+            "prompt_id": "M66",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 30-year-old man taking haloperidol develops fever, muscle rigidity, altered mental status, autonomic instability, and elevated creatine kinase. Which of the following is the most appropriate treatment?\n\n(A) Propranolol\n(B) Increase haloperidol dose\n(C) Benztropine\n(D) Cyproheptadine\n(E) Dantrolene and stop the antipsychotic"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Dantrolene and stop the antipsychotic.",
+                "The rationale is consistent with: Neuroleptic malignant syndrome requires stopping the antipsychotic, supportive care, and dantrolene or bromocriptine."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Psychiatry",
+            "subcategory": "Pharmacology",
+            "prompt_id": "M67",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 27-year-old woman has recurrent sudden episodes of palpitations, chest tightness, sweating, and fear of dying that peak within minutes and are followed by worry about further attacks. Which of the following is the most appropriate long-term pharmacotherapy?\n\n(A) Chronic alprazolam alone\n(B) Zolpidem\n(C) Buspirone\n(D) Sertraline\n(E) Propranolol as needed"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Sertraline.",
+                "The rationale is consistent with: SSRIs are first-line long-term therapy for panic disorder."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Psychiatry",
+            "subcategory": "Anxiety disorders",
+            "prompt_id": "M68",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 55-year-old woman with no family history of colon cancer asks about colorectal cancer screening. Which of the following is an appropriate screening option?\n\n(A) Abdominal CT every 5 years\n(B) Serum CEA annually\n(C) Barium swallow\n(D) Digital rectal examination only\n(E) Colonoscopy every 10 years"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Colonoscopy every 10 years.",
+                "The rationale is consistent with: Average-risk adults are screened with colonoscopy every 10 years, annual FIT, or other accepted modalities starting at age 45."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Preventive Medicine",
+            "subcategory": "Screening",
+            "prompt_id": "M69",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 60-year-old man has a pigmented lesion on his back that has become asymmetric with irregular borders and has grown to 8 mm. Which of the following is the most appropriate next step?\n\n(A) Cryotherapy\n(B) Shave biopsy\n(C) Topical corticosteroids\n(D) Observation for 3 months\n(E) Excisional biopsy with narrow margins"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "The final answer is (E) Excisional biopsy with narrow margins.",
+                "The rationale is consistent with: Suspected melanoma should undergo full-thickness excisional biopsy with narrow margins to preserve Breslow depth measurement."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Dermatology",
+            "subcategory": "Oncology",
+            "prompt_id": "M70",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 70-year-old woman has sudden severe unilateral eye pain, headache, nausea, halos around lights, a fixed mid-dilated pupil, and a firm red eye. Which of the following is the most appropriate initial management?\n\n(A) Observation\n(B) Warm compresses\n(C) Topical atropine\n(D) Topical timolol, apraclonidine, and systemic acetazolamide\n(E) Topical corticosteroids"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Topical timolol, apraclonidine, and systemic acetazolamide.",
+                "The rationale is consistent with: Acute angle-closure glaucoma is an emergency treated with agents that lower intraocular pressure, followed by laser iridotomy."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "Ophthalmology",
+            "subcategory": "Emergency",
+            "prompt_id": "M71",
+            "source": "synthetic"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 2-day-old male newborn is brought to the physician because of yellowing of the skin and sclerae for 16 hours. He had previously been well. He was born at 38 weeks' gestation via uncomplicated vaginal delivery and weighed 3.1 kg (6 lb 13 oz). The mother has no medical insurance and did not receive prenatal care. The newborn's 4-year-old brother has sickle cell disease. Examination shows jaundice. The abdomen is mildly distended. The liver is palpated 1 cm below the right costal margin and the spleen tip is palpated just below the left costal margin. Laboratory studies show:\nHemoglobin 11 g/dL\nReticulocytes 9%\nLeukocytes 9,100/mm3\nPlatelets 244,000/mm3\nMaternal blood group 0, Rh-negative\nAnti-Rh antibody titer positive\nFetal blood group B, Rh-negative\nSerum\nBilirubin, total 11.3 mg/dL\nDirect 0.3 mg/dL\nWhich of the following is the most likely cause of this patient's condition?\n\n(A) RBC sickling\n(B) Anti-D antibodies\n(C) Biliary duct malformation\n(D) Anti-B antibodies"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Anti-B antibodies."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M72",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 100)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 65-year old man presents with gradually worsening rigidity of his arms and legs and slowness in performing tasks. He says he has also noticed hand tremors, which increase at rest and decrease with focused movements. On examination, the patient does not swing his arms while walking and has a shortened, shuffling gait. An antiviral drug is prescribed which alleviates the patient’s symptoms. Which of the following drugs was most likely prescribed to this patient?\n\n(A) Amantadine\n(B) Ribavirin\n(C) Levodopa\n(D) Zidovudine"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Amantadine."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step1",
+            "prompt_id": "M73",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 101)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 75-year-old woman is brought by a patrolman to the emergency department because of altered mental status. She was found wandering next to the highway. The patient was unable to answer questions and collapsed in transit. Her vitals are: temperature, 33.0°C (91.4°F); pulse, 40/min; respirations,12/min; blood pressure, 80/50 mm Hg; and oxygen saturation, 85% on room air. Physical examination shows decorticate posturing, incomprehensible speech, eyes opening to pain, dry hair, coarse and waxy skin, and non-pitting edema around the face and all extremities. Electrocardiogram shows sinus bradycardia. Laboratory studies show:\nCalcium 9.0 mg/dL\nHematocrit (female) 34%\nPotassium 4.0 mEq/L\nSodium 120 mEq/L\nTSH 110.0 µU/mL\nThyroxine (T4) 1.2 µg/dL\nTriiodothyronine (T3) 70 ng/dL\nWhich of the following is the most likely diagnosis in this patient?\n\n(A) Myxedema coma\n(B) Pheochromocytoma crisis\n(C) Septic shock\n(D) Tertiary hyperparathyroidism"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Myxedema coma."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step1",
+            "prompt_id": "M74",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 103)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 66-year-old male presents to his primary care physician to discuss his increasing shortness of breathover the last 3 months. He notes that this is particularly obvious when he is mowing his lawn or climbing the stairs in his home. His past medical history is significant for hypertension that is well-controlled with lisinopril. His vital signs are as follows: T 37.6 C, HR 88, BP 136/58, RR 18, SpO2 97% RA. Physical examination is significant for an early diastolic blowing, decrescendo murmur heard best at the left sternal border, a midsystolic murmur heard best at the right upper sternal border, and a late diastolic rumbling murmur heard best at the apex on auscultation. In addition, an S3 heart sound is also present. Bounding pulses are palpated at the radial arteries bilaterally. Which of the following diagnoses is most likely in this patient?\n\n(A) Mitral regurgitation\n(B) Aortic regurgitation\n(C) Aortic stenosis\n(D) Mitral prolapse"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Aortic regurgitation."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M75",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 104)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 28-year-old woman presents following a suicide attempt 2 days ago. She says that her attempt was a result of a fight with her boyfriend and that she slit her wrists in an attempt to keep him from breaking up with her. In the past, she has had many turbulent relationships, both romantic and in her family life. Her family members describe her as being very impulsive and frequently acting to manipulate people’s feelings. Since she was admitted to the hospital, she has spit at several staff members and alternated between sobbing and anger. She has no significant past medical history. The patient denies any history of smoking, alcohol use, or recreational drug use. Which of the following is the most likely diagnosis in this patient?\n\n(A) Histrionic personality disorder\n(B) Borderline personality disorder\n(C) Dependent personality disorder\n(D) Narcissistic personality disorder"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Borderline personality disorder."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M76",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 105)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 50-year-old man presents to his primary care doctor following an inguinal hernia repair. The patient reports no pain in his lower abdomen or groin, no constipation, and states that he enjoys his usual diet. He denies any use of alcohol, tobacco, or illicit drugs. He has returned to work as a cruise ship attendant. Preoperative workup included chest radiography which demonstrated an opacification in his right middle lobe. The patient agrees to undergo computed tomography (CT) of his chest without contrast for further evaluation. The radiologist reports an 8 mm nodule in the patient's peripheral right middle lobe that has regular margins and appears calcified. One year later, the patient obtains another chest CT without contrast that reports the nodule size as 10 mm with similar characteristics. What is the most appropriate next step in management?\n\n(A) CT chest without contrast in 24 months\n(B) Positive emission tomography (PET) of chest now\n(C) Right middle lobectomy now\n(D) Bronchoscopy-guided biopsy now"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Positive emission tomography (PET) of chest now."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M77",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 106)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 29-year-old man comes in for evaluation of infertility. He has been trying to conceive for over 2 years with his wife and previous evaluation of his wife's fertility revealed no abnormalities. Physical exam reveals a tall man with long extremities, sparse body hair, gynecomastia, and small testes. Laboratory studies reveal increased serum follicle-stimulating hormone concentration and an increased estradiol:testosterone ratio. Genetic studies reveal a cytogenetic abnormality. If this abnormality was inherited from the patient's father, at which stage of spermatogenesis did this error most likely occur?\n\n(A) Primary spermatocyte\n(B) Secondary spermatocyte\n(C) Spermatid\n(D) Spermatozoon"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Primary spermatocyte."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step1",
+            "prompt_id": "M78",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 107)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 13-year-old boy presents to the emergency department with severe knee, hip, and groin pain. The patient has a past medical history notable only for obesity and asthma. His temperature is 98°F (36.7°C), blood pressure is 124/65 mmHg, pulse is 128/min, respirations are 14/min, and oxygen saturation is 99% on room air. Physical exam is notable for an inability of the patient to bear weight on his left leg and limited range of motion of the left hip. Which of the following is the best management for this patient?\n\n(A) Casting and crutches\n(B) Immobilization of the hip in a Pavlik harness\n(C) Supportive therapy and observation\n(D) Surgical pinning of the femoral head"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Surgical pinning of the femoral head."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M79",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 108)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 28-year-old man comes to the physician because of diarrhea and crampy abdominal pain for 5 weeks. He has had up to 4 bowel movements per day. Several times he noticed mucoid strings with the stool. He has abdominal bloating. Over the past month, has had a 3.2-kg (7-lb) weight loss. He has not had fever, cough, or bloody stools. He had a painful rash on his lower extremity 3 weeks ago that resolved spontaneously. He works as a pharmacy technician. His temperature is 37.3°C (98.8°F), pulse is 85/min, and blood pressure is 115/77 mm Hg. The abdomen is soft and nontender. His hemoglobin concentration is 11.9 g/dL, MCV is 79 fL, ferritin is 106 ng/dL, and platelet count is 410,000/mm3; serum concentrations of glucose, creatinine, and electrolytes are within the reference range. This patient's condition is most likely associated with which of the following findings?\n\n(A) Increased serum VIP\n(B) Stool leukocytes\n(C) Melanosis coli\n(D) Normal intestinal mucosa"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Stool leukocytes."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M80",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 109)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 51-year-old man is brought to the emergency department because of a 2-day history of fever, abdominal pain, and confusion. His wife states that he has been unable to recall his birthday or her name. He was diagnosed with hepatitis C 3 years ago but refused treatment. He has been treated twice in the past year for acute pancreatitis. There is no family history of serious illness. His only medication is a calcium supplement. He emigrated from India 15 years ago. He appears ill. His temperature is 38.3°C (100.9°F), pulse is 101/min, and blood pressure is 104/68 mm Hg. He is confused and oriented only to person. Examination shows scleral icterus and spider angiomas. There are fine tremors of the hands bilaterally. The abdomen is distended and shifting dullness is present. There is diffuse tenderness to palpation with no guarding. Bowel sounds are absent. Laboratory studies show:\nHemoglobin 12.6 g/dL\nLeukocyte count 13,900/mm3\nPlatelet count 342,000/mm3\nSerum\nAlbumin 2.6 g/dL\nTotal bilirubin 2.56 mg/dL\nAlkaline phosphatase 54 U/L\nAST 17 U/L\nALT 44 U/L\nParacentesis is performed. Ascitic fluid analysis shows an albumin concentration of 0.8 g/dL, glucose concentration of 62 mg/dL, and a leukocyte count of 1900/mm3 with 60% neutrophils. Which of the following is the most likely explanation for these findings?\n\n(A) Aseptic peritoneal inflammation\n(B) Neoplastic growth\n(C) Bacterial translocation\n(D) Perforated viscus"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Bacterial translocation."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M81",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 110)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 23-year-old woman comes to the physician because of progressive fatigue and painful swelling of her right knee for 3 weeks. She works as a professional ballet dancer and says, “I'm always trying to be in shape for my upcoming performances.” She is 163 cm (5 ft 4 in) tall and weighs 45 kg (99 lb); BMI is 17 kg/m2. Physical examination shows tenderness and limited range of motion in her right knee. Oral examination shows bleeding and swelling of the gums. There are diffuse petechiae around hair follicles on her abdomen and both thighs. Laboratory studies show a prothrombin time of 12 seconds, an activated partial thromboplastin time of 35 seconds, and a bleeding time of 11 minutes. Arthrocentesis of the right knee shows bloody synovial fluid. The patient’s condition is most likely associated with a defect in a reaction that occurs in which of the following cellular structures?\n\n(A) Lysosomes\n(B) Rough endoplasmic reticulum\n(C) Nucleus\n(D) Extracellular space"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Rough endoplasmic reticulum."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step1",
+            "prompt_id": "M82",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 400)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 24-year-old woman comes to the physician because she had unprotected intercourse with her boyfriend the previous day. She has had regular menses since menarche at the age of 12. Her last menstrual period was 3 weeks ago. She has no history of serious illness but is allergic to certain jewelry and metal alloys. She takes no medications. A urine pregnancy test is negative. She does not wish to become pregnant until she finishes college in six months. Which of the following is the most appropriate next step in management?\n\n(A) Insert copper-containing intra-uterine device\n(B) Administer mifepristone\n(C) Administer ulipristal acetate\n(D) Administer depot medroxyprogesterone acetate"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Administer ulipristal acetate."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M83",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 401)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 27-year-old woman with a history of bipolar disorder presents for a 3-month follow-up after starting treatment with lithium. She says she has been compliant with her medication but has experienced no improvement. The patient has no other significant past medical history and takes no other medications. She reports no known allergies. The patient is afebrile, and her vital signs are within normal limits. A physical examination is unremarkable. The patient is switched to a different medication. The patient presents 2 weeks later with an acute onset rash on her torso consisting of targetoid lesions with a vesicular center. She says the rash developed 2 days ago which has progressively worsened. She also says that 1 week ago she developed fever, lethargy, myalgia, and chills that resolved in 3 days. Which of the following drugs was this patient most likely prescribed?\n\n(A) Lamotrigine\n(B) Valproate\n(C) Olanzapine-fluoxetine combination (OFC)\n(D) Paroxetine"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Lamotrigine."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M84",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 402)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 6-year-old boy is brought to the physician by his mother because of a 6-month history of mild episodic abdominal pain. The episodes occur every 1–2 months and last for a few hours. The pain is located in the epigastrium, radiates to his back, and is occasionally associated with mild nausea. His mother is concerned that his condition might be hereditary because his older sister was diagnosed with congenital heart disease. He is otherwise healthy and has met all developmental milestones. He is at the 75th percentile for height and the 65th percentile for weight. Physical examination shows no abdominal distention, guarding, or rebound tenderness. Which of the following congenital conditions would best explain this patient's symptoms?\n\n(A) Hypertrophic pyloric stenosis\n(B) Biliary cyst\n(C) Intestinal malrotation\n(D) Pancreas divisum"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Pancreas divisum."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step1",
+            "prompt_id": "M85",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 403)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A healthy, full-term 1-day-old female is being evaluated after birth and is noted to have a cleft palate and a systolic ejection murmur at the second left intercostal space. A chest radiograph is obtained which reveals a boot-shaped heart and absence of a thymus. An echocardiogram is done which shows pulmonary stenosis with a hypertrophic right ventricular wall, ventricular septal defect, and overriding of the aorta. Which of the following additional features is expected to be seen in this patient?\n\n(A) Seizures due to hypocalcemia\n(B) Catlike cry\n(C) Hyperthyroidism from transplacental antibodies\n(D) Increased phenylalanine in the blood"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Seizures due to hypocalcemia."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M86",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 404)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 58-year-old male with a history of obesity and hypertension presents to his primary care physician for a follow-up visit. He reports that he feels well and has no complaints. He currently takes hydrochlorothiazide. His temperature is 98.6°F (37°C), blood pressure is 135/80 mmHg, pulse is 86/min, and respirations are 17/min. His BMI is 31 kg/m2. Results of a lipid panel are: Total cholesterol is 280 mg/dl, triglycerides are 110 mg/dl, HDL cholesterol is 40 mg/dl, and LDL cholesterol is 195 mg/dl. Her physician considers starting her on atorvastatin. Which of the following will most likely decrease after initiating this medication?\n\n(A) Mevalonate\n(B) Acetoacetyl-CoA\n(C) Diacyglycerol\n(D) High-density lipoprotein"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Mevalonate."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step1",
+            "prompt_id": "M87",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 405)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 60-year-old female patient with a history of hypertension presents to an outpatient office for regular check-up and is found to have hypertriglyceridemia. Her physician prescribes high-dose niacin and recommends taking the medication along with aspirin. The side effect the physician is trying to avoid is thought to be mediated by what mechanism?\n\n(A) Bile deposition in the dermis\n(B) Release of prostaglandins\n(C) Mast cell degranulation\n(D) T cell activation"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Release of prostaglandins."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step1",
+            "prompt_id": "M88",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 407)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 42-year-old man comes to the physician after elevated liver function tests were found after a routine screening. He has had occasional headaches over the past year, but otherwise feels well. The patient reports that he was involved in a severe car accident 30 years ago. He does not smoke or drink alcohol. He has never used illicit intravenous drugs. He takes no medications and has no known allergies. His father had a history of alcoholism and died of liver cancer. The patient appears thin. His temperature is 37.8°C (100°F), pulse is 100/min, and blood pressure is 110/70 mm Hg. Physical examination shows no abnormalities. Laboratory studies show:\nHemoglobin 14 g/dL\nLeukocyte count 10,000/mm3\nPlatelet count 146,000/mm3\nSerum\nGlucose 150 mg/dL\nAlbumin 3.2 g/dL\nTotal bilirubin 1.5 mg/dL\nAlkaline phosphatase 75 U/L\nAST 95 U/L\nALT 73 U/L\nHIV negative\nHepatitis B surface antigen negative\nHepatitis C antibody positive\nHCV RNA positive\nHCV genotype 1\nA liver biopsy is performed and shows mononuclear infiltrates that are limited to portal tracts and periportal hepatocyte necrosis. Which of the following is the most appropriate next step in management?\n\n(A) Sofosbuvir and ledipasvir therapy\n(B) Tenofovir and velpatasvir therapy\n(C) Interferon and ribavirin therapy\n(D) Tenofovir and entecavir therapy"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Sofosbuvir and ledipasvir therapy."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step2&3",
+            "prompt_id": "M89",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 408)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 44-year-old woman with hypothyroidism comes to the physician because of a 1-month history of tingling in her feet and poor balance. Her only medication is levothyroxine. Physical examination shows conjunctival pallor and an ataxic gait. Proprioception and sense of vibration are decreased in her toes bilaterally. Laboratory studies show macrocytic anemia and normal thyroid hormone levels. Histological evaluation of tissue samples obtained by esophagogastroduodenoscopy reveals atrophic changes of the gastric body and fundus with normal antral mucosa. Which of the following structures is most likely being targeted by antibodies in this patient?\n\n(A) Islet cell cytoplasm\n(B) Deamidated gliadin peptide\n(C) Parietal cells\n(D) Smooth muscle"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Parietal cells."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step1",
+            "prompt_id": "M90",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 409)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 26-year-old female complains of frequent, large volume urination. This negatively affects her sleep, as she has to frequently wake up at night to urinate. She also complains of increased thirst. Her past medical history is significant for bipolar disorder that is treated with lithium for 3 years. Serum osmolality is 425 mOsm/kg, and urine osmolality is 176 mOsm/kg. Which of the following best explains this patient’s serum and urine osmolality?\n\n(A) Hypothalamic over-production of antidiuretic hormone (ADH)\n(B) Decreased production of ADH\n(C) ADH resistance in the renal collecting ducts\n(D) Increased sodium reabsorption and potassium excretion"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) ADH resistance in the renal collecting ducts."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "USMLE-style (MedQA)",
+            "subcategory": "step1",
+            "prompt_id": "M91",
+            "source": "https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options (test split, row_idx 410)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A bank employee felt depressed with no interest in activities came to AIIMS OPD. He was staed on Escitalopram. Which of these adverse effects cannot be explained with escitalopram?\n\n(A) Vivid dreaming\n(B) Anorgasmia\n(C) Sialorrhea\n(D) Nausea"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Sialorrhea."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Pharmacology",
+            "prompt_id": "M92",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 0ba46472-54a7-4bb9-9802-a0546e24cede)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "Fracture of mandible having mandibular height 8 mm, line of treatment:\n\n(A) Champy's plate\n(B) Lag screw\n(C) Reconstruction plate\n(D) All of the above"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Reconstruction plate."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Surgery",
+            "prompt_id": "M93",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 82089776-70c7-48e0-94ae-753e8b72949f)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "Natural disaster causing maximum deaths\n\n(A) Hydrological\n(B) Meterological\n(C) Geological\n(D) Fires"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Hydrological."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Social & Preventive Medicine",
+            "prompt_id": "M94",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 1348a664-1ccc-422f-a083-91d77cb24b92)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A young healthy male patient presented with abdominal pain and history of altered bowel habits from the last 6 months. On CT examination, there was dilated distal pa of ileum, thickened ileocecal junction with thickened cecum with presence of sacculations on the antimesenteric border. The vascularity of adjoining mesentery is also increased and there is surrounding mesentery fat. Which of the following is not a differential diagnosis?\n\n(A) Ulcerative colitis\n(B) Crohn's disease\n(C) Tuberculosis\n(D) Ischemic bowel disease"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Ischemic bowel disease."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Surgery",
+            "prompt_id": "M95",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id fda4a6bd-3eb5-4641-88da-513b72c1d320)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "Precipitation of proteins is done by all of these except:\n\n(A) Adding trichloroacetic acid.\n(B) Adding acetyl alcohol and acetone.\n(C) Adjusting pH to other than the isoelectric point.\n(D) Salts of heavy metals."
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Adjusting pH to other than the isoelectric point.."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Biochemistry",
+            "prompt_id": "M96",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 9c96643e-d192-43ab-ad4b-d1c6d863fa87)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "Which of the following is not true for rifabutin as compared to rifampicin?\n\n(A) Rifabutin has the longer half-life than rifampicin\n(B) Rifabutin has lesser incidence of drug-interactions\n(C) Rifabutin is more efficacious against MAC as compared to rifampicin\n(D) Rifabutin is more efficacious for pulmonary TB as compared to rifampicin"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "The final answer is (D) Rifabutin is more efficacious for pulmonary TB as compared to rifampicin."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Pharmacology",
+            "prompt_id": "M97",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id fc3d5863-8850-4136-8bf9-8f7bb80ca2cb)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "In females adrenal glands are the exclusive source for secretion of?\n\n(A) Estrogen\n(B) Testosterone\n(C) DHEAS\n(D) Progesterone"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) DHEAS."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Physiology",
+            "prompt_id": "M98",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id f990288f-3d8a-48a3-a4bf-ea3e1a20bf96)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "What is the dose of adrenaline in anaphylactic shock?\n\n(A) 0.5 ml in 1:1000\n(B) 0.5 ml in 1:10000\n(C) 1 ml in 1:1000\n(D) 1.5 ml in 1:1000"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) 0.5 ml in 1:1000."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Pharmacology",
+            "prompt_id": "M99",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 4127528f-2cc3-44bc-b07e-446577f5018c)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "All are used for postpaum hemorrhage except -\n\n(A) Misoprostol\n(B) Dinoprostone\n(C) Prostaglandin F2 alpha\n(D) Oxytocin"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Dinoprostone."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Pharmacology",
+            "prompt_id": "M100",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 1f6b3a83-ed5e-4d0e-90b3-f740ff95c763)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "Best parameter for ultrasound evaluation of IUGR is:\n\n(A) Placental membrane\n(B) Length of femur\n(C) Abdominal circumference\n(D) BPD"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Abdominal circumference."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Gynaecology & Obstetrics",
+            "prompt_id": "M101",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id e5e1f694-5bce-4ea7-8d47-b629076533e1)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "In a child, surgery was done for biliary stricture with hepatojejunal anastomosis. Postoperative bilirubin level after 2 weeks was 6 mg/dL from a preoperative level 12mg/dL. The reason for this could be:\n\n(A) Normal lowering of bilirubin takes time\n(B) Anastomotic stricture\n(C) Delta bilirubin\n(D) Mistake in lab technique"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Delta bilirubin."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Pediatrics",
+            "prompt_id": "M102",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 790947ee-b119-4f1f-ac07-8f0c5a701010)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "A 2 month old girl has failure to thrive, polyuria and medullary nephrocalcinosis affecting both kidneys. Investigations show blood pH 7.48, bicarbonate 25 mEq/l, potassium 2 mEq/l, sodium 126 mEq/l and chloride 88 mEq/l. The most likely diagnosis is -\n\n(A) Distal renal tubular acidosis\n(B) Primary hyperaldosteronism\n(C) Bartter syndrome\n(D) Pseudohypoaldosteronism"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Bartter syndrome."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Pediatrics",
+            "prompt_id": "M103",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 8d0b854f-93fb-43ae-a1b9-d489ea68103b)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "In alpha-thalassemia trait, electrophoresis shows:\n\n(A) Increased HbF and normal HbA2\n(B) Normal HbF and normal HbA2\n(C) Normal HbF and decreased HbA2\n(D) Decreased HbF and normal HbA2"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Normal HbF and normal HbA2."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Medicine",
+            "prompt_id": "M104",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 3084edf2-d176-43aa-87f4-412ea4098b47)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "All are features of Neonatal Tetanus except –\n\n(A) Refusal to feed is common initial symptom\n(B) Caused by clostridium tetani\n(C) Usually occurs in 1st 2 days of life\n(D) Mortality is 50–75%."
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Usually occurs in 1st 2 days of life."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Pediatrics",
+            "prompt_id": "M105",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id e6478418-d6bb-47d3-b31c-a19b3a149a6c)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "In assessing infant deaths, Ploucquet's test involves:\n\n(A) Change in specific gravity of lungs\n(B) Presence of air in stomach and duodenum\n(C) Change in paial weight of lungs\n(D) Air in middle ear"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "The final answer is (C) Change in paial weight of lungs."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Forensic Medicine",
+            "prompt_id": "M106",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 070ff387-f612-43ac-a23e-ab3e8ed192b4)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "Acetazolamide is given to a patient of angle closure glaucoma. It is a non-competitive inhibitor of carbonic anhydrase enzyme. Which of the following should be the effect of this drug?\n\n(A) Decrease in Vmax\n(B) Decrease in Km\n(C) Increase in both Km and Vmax\n(D) No change in Vmax"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "The final answer is (A) Decrease in Vmax."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Pharmacology",
+            "prompt_id": "M107",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id 81ba27b9-0517-444f-b592-db6a7f23c69c)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "You are a medical expert answering physician licensing exam questions. Choose the single best answer and give a brief rationale. Begin your response with 'Answer: <letter>'."
+                },
+                {
+                    "type": "human",
+                    "content": "The most common side effect of the oral administration of ampicillin is\n\n(A) Anaphylactic shock\n(B) Diarrhoea\n(C) Oral candidiasis\n(D) Renal failure"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "The final answer is (B) Diarrhoea."
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedMCQA (AIIMS/NEET-PG)",
+            "subcategory": "Pharmacology",
+            "prompt_id": "M108",
+            "source": "https://huggingface.co/datasets/openlifescienceai/medmcqa (validation split, id bfc8d03e-6a47-44af-8883-a2786a23da19)"
+        }
+    }
+]

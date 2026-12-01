@@ -1,0 +1,461 @@
+[
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "经调查证实出现医院感染流行时，医院应报告当地卫生行政部门的时间是（　　）。\n\n(A) 2小时\n(B) 4小时内\n(C) 8小时内\n(D) 12小时内\n(E) 24小时内"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "最终答案是（E）24小时内。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "卫生法规",
+            "prompt_id": "MZH1",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 0)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "8岁男孩，右肘关节外伤，当地摄X线片诊断肱骨髁上骨折，经两次手法复位未成功，来院时为伤后48小时。查体：右肘关节半屈位，肿胀较重，压痛明显，手指活动障碍，桡动脉搏动弱，手指凉、麻木。应诊断为肱骨髁上骨折合并（　　）。\n\n(A) 主要静脉损伤\n(B) 广泛软组织挫伤\n(C) 肱动脉损伤\n(D) 肌肉断裂伤\n(E) 正中、尺、桡神经损伤"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "最终答案是（C）肱动脉损伤。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第四部分　运动系统疾病",
+            "prompt_id": "MZH2",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 1)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "最易引起输血后肝炎的病毒是（　　）。\n\n(A) HBV\n(B) HAV\n(C) HCV\n(D) HDV\n(E) HEV"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "最终答案是（C）HCV。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "医学微生物学",
+            "prompt_id": "MZH3",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 2)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "基础代谢率低于正常范围的疾患是（　　）。\n\n(A) 白血病\n(B) 库欣综合征\n(C) 垂体性肥胖症\n(D) 中暑\n(E) 糖尿病"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "最终答案是（C）垂体性肥胖症。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第一部分　历年真题",
+            "prompt_id": "MZH4",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 3)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "提示胸腔手术后内出血的指征是引流管中每小时引流出血液量持续超过（　　）。\n\n(A) 150ml\n(B) 100ml\n(C) 15ml\n(D) 200ml\n(E) 500ml"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "D",
+            "guidelines": [
+                "最终答案是（D）200ml。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第1篇　呼吸系统",
+            "prompt_id": "MZH5",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 4)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "初产妇，23岁，规律宫缩10小时，持续观察2小时，宫口由6cm开大至7cm，胎头＋1，胎心140次/分。恰当的处置应为（　　）。\n\n(A) 严密观察产程进展\n(B) 肌注杜冷丁\n(C) 静脉滴注缩宫素\n(D) 立即行人工破膜\n(E) 立即行剖宫手术"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "最终答案是（A）严密观察产程进展。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第一部分　历年真题",
+            "prompt_id": "MZH6",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 5)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "胃癌最主要的转移途径是（　　）。\n\n(A) 直接蔓延\n(B) 淋巴转移\n(C) 血行转移\n(D) 腹腔内种植\n(E) 盆腔转移"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "最终答案是（B）淋巴转移。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第3篇　消化系统",
+            "prompt_id": "MZH7",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 6)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "猩红热多在发热后多久出现皮疹（　　）。\n\n(A) 12小时之内\n(B) 12～48小时\n(C) 60～72小时\n(D) 84～96小时\n(E) 大于96小时"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "最终答案是（B）12～48小时。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第六部分　儿科疾病",
+            "prompt_id": "MZH8",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 7)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "患者，男，6岁。胸骨左缘第3～4肋间闻及2～3级或3级以上粗糙的全收缩期杂音，首先考虑为（　　）。\n\n(A) 二尖瓣狭窄\n(B) 主动脉瓣关闭不全\n(C) 二尖瓣关闭不全\n(D) 主动脉瓣狭窄\n(E) 室间隔缺损"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "E",
+            "guidelines": [
+                "最终答案是（E）室间隔缺损。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第2篇　心血管系统",
+            "prompt_id": "MZH9",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 8)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "急性Q波心肌梗死发病6小时内来诊，使闭塞冠状动脉再通，限制梗死面积，首选治疗措施是（　　）。\n\n(A) 抗血小板聚集治疗\n(B) 冠状动脉造影及支架植入术\n(C) 绝对卧床休息、吸氧\n(D) 静脉点滴硝酸甘油\n(E) 静脉溶栓治疗"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "最终答案是（B）冠状动脉造影及支架植入术。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第2篇　心血管系统",
+            "prompt_id": "MZH10",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 10)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "某人的红细胞与B型血的血清凝集，其血清与B型血的红细胞也凝集，此人血型为（　　）。\n\n(A) A型\n(B) AB型\n(C) O型\n(D) B型\n(E) Rh型"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "最终答案是（A）A型。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "生理学",
+            "prompt_id": "MZH11",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 11)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "糖原分子中一个葡萄糖单位经糖酵解途径分解成乳酸时能产生几分子ATP？（　　）\n\n(A) 2\n(B) 1\n(C) 3\n(D) 4\n(E) 5"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "最终答案是（C）3。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "生物化学",
+            "prompt_id": "MZH12",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 12)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "治疗闭角型青光眼应选择（　　）。\n\n(A) 毛果芸香碱\n(B) 新斯的明\n(C) 加兰他敏\n(D) 阿托品\n(E) 去甲肾上腺素"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "最终答案是（A）毛果芸香碱。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "药理学",
+            "prompt_id": "MZH13",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 13)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "不能测血钠时补液种类应选择（　　）。\n\n(A) 2/3张含钠液\n(B) 等张含钠液\n(C) 1/2张含钠液\n(D) 1/3张含钠液\n(E) 1/4张含钠液"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "最终答案是（C）1/2张含钠液。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第六部分　儿科疾病",
+            "prompt_id": "MZH14",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 14)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "下列各项中，不属于法律中规定的孕产期保健服务内容的为（　　）。\n\n(A) 母婴保健指导\n(B) 孕妇、产妇保健\n(C) 孕妇职业卫生保健\n(D) 胎儿保健\n(E) 新生儿保健"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "C",
+            "guidelines": [
+                "最终答案是（C）孕妇职业卫生保健。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "卫生法规",
+            "prompt_id": "MZH15",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 15)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "肺炎球菌肺炎的抗生素治疗停药指标是（　　）。\n\n(A) 热退停药\n(B) 热退3天\n(C) 热退5～7天\n(D) 症状体征消失\n(E) 胸片病变消退"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "B",
+            "guidelines": [
+                "最终答案是（B）热退3天。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第一部分　历年真题",
+            "prompt_id": "MZH16",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 18)"
+        }
+    },
+    {
+        "inputs": {
+            "messages": [
+                {
+                    "type": "system",
+                    "content": "你是一名医学专家，正在回答医师资格考试的选择题。请选择唯一最佳答案并简要说明理由。回答请以“答案：<字母>”开头。"
+                },
+                {
+                    "type": "human",
+                    "content": "患儿，女，1岁，仍单纯母乳喂养，不愿进辅食，近1个月面色渐苍白，活动少，捡土块吃。血象：Hb60g/L，RBC3.05×1012/L，WBC8×109/L，PLT225×109/L，MCV74pg、MCH26fl、MCHC28%。治疗该患儿最佳的方案是（　　）。\n\n(A) 铁剂加维生素C\n(B) 铁剂加输血\n(C) 铁剂加叶酸\n(D) 铁剂加维生素B12\n(E) 泼尼松加铁剂"
+                }
+            ]
+        },
+        "expectations": {
+            "expected_response": "A",
+            "guidelines": [
+                "最终答案是（A）铁剂加维生素C。"
+            ]
+        },
+        "tags": {
+            "evaluation_level": "medical",
+            "category": "MedQA (中国执业医师)",
+            "subcategory": "第六部分　儿科疾病",
+            "prompt_id": "MZH17",
+            "source": "https://huggingface.co/datasets/bigbio/med_qa (med_qa_zh_source, test split, row_idx 19)"
+        }
+    }
+]
